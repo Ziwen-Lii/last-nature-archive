@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>人类最后一次看见自然 · 未来自然档案馆</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%23f7f3ea'/%3E%3Cpath d='M33 52C16 37 16 18 34 8c17 12 16 32-1 44Z' fill='%236a8f6b'/%3E%3Cpath d='M33 49c0-13 0-26 1-38M34 27c-8-3-12-8-15-13M34 33c8-2 12-7 16-13' fill='none' stroke='%23365c43' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./styles/main.css?v=archive-live-20260517">
+<script type="importmap">
+  {
+    "imports": {
+      "three": "./assets/vendor/three-0.180.module.js",
+      "@sparkjsdev/spark": "./assets/vendor/spark.module.js"
+    }
+  }
+</script>
+</head>
+<body>
+  <header class="topbar" aria-label="作品导航">
+    <div class="brand-mark">
+      <i aria-hidden="true"></i>
+      <strong>LAST NATURE ARCHIVE</strong>
+      <span>人类最后一次看见自然</span>
+    </div>
+    <div class="chapter-chip" id="chapterChip">自然 · 社会 · 技术 · 地球</div>
+    <button class="notes-toggle" id="notesToggle" type="button">讲解词</button>
+  </header>
+
+  <aside class="side-rail" aria-hidden="true">
+    <div class="rail-number" id="railNumber">ARCHIVE 001 / 032</div>
+    <div class="rail-page" id="railPage">00 / 32</div>
+  </aside>
+
+  <main id="deck" aria-label="人类最后一次看见自然 HTML 交互网页 PPT"></main>
+
+  <nav class="bottom-progress" aria-label="页面控制">
+    <button class="nav-btn" id="prevBtn" type="button" aria-label="上一页">‹</button>
+    <div class="progress-track" aria-hidden="true"><i id="progressBar"></i></div>
+    <button class="nav-btn" id="nextBtn" type="button" aria-label="下一页">›</button>
+  </nav>
+
+  <aside class="notes-panel" id="notesPanel" aria-live="polite">
+    <b id="notesTitle">讲解词</b>
+    <p id="notesText"></p>
+  </aside>
+
+<script defer src="./scripts/config.js?v=archive-live-20260517"></script>
+<script defer src="./scripts/slides.js?v=archive-live-20260517-splat3"></script>
+<script defer src="./scripts/visuals.js?v=archive-live-20260517-splat3"></script>
+<script defer src="./scripts/app.js?v=archive-live-20260517-splat3"></script>
+<script type="module" src="./scripts/butterfly-splat.js?v=archive-live-20260517-splat3"></script>
+</body>
+</html>
